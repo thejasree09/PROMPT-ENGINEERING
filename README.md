@@ -80,3 +80,48 @@ Explanation:
 This prompt explains how Generative AI architectures are applied in different industries and how they help solve real-world problems.
 
 ### 4. Impact of Scaling in LLMs
+Explanation:
+This prompt describes how increasing model size, training data and computing power influences the performance, capabilities and development cost of Large Language Models.
+
+### 5. Large Language Models and How They Are Built
+Explanation: 
+This prompt explains the complete process of building an LLM, from collecting and preparing training data to training, fine-tuning and deploying the model.
+
+## Claude AI
+
+###  1. Foundational Concepts of Generative AI
+Explanation:
+This prompt asks for a complete beginner-level overview of Generative AI in one response. The word “fundamentals” keeps the answer basic and easy to follow. The list (definition, working principles, types, advantages, limitations) works as a checklist, so the answer covers what it is, how it works, and a balanced view of its strengths and weaknesses. The request for real-world examples and a simple diagram makes the output practical and report-ready.
+
+### 2. Generative AI Architectures (Transformers)
+Explanation:
+This prompt focuses on the internal design of the main generative models. Naming GANs, VAEs, Diffusion Models, and Transformers sets the exact scope. Asking for components (for example generator and discriminator in a GAN, or self-attention in a Transformer) and working processes makes the answer technical. Asking for differences produces a comparison, and asking for diagrams gives a visual for each architecture.
+
+### 3. Generative AI Architectures and Applications
+Explanation:
+This prompt links the technical side to real-world use. Listing the five fields (healthcare, education, business, image generation, content creation) forces the answer to cover many domains instead of staying general. Asking for practical examples, such as drug discovery in healthcare or AI tutors in education, makes the answer concrete. It shows which architecture suits which task.
+
+### 4. Impact of Scaling in LLMs
+Explanation:
+This prompt explains the idea of scaling. It names three inputs (parameters, training data, compute) and four outcomes (performance, accuracy, capabilities, training cost), so the answer shows cause and effect. Asking for a comparison graph produces a visual that shows how performance improves as scale grows, and how cost rises with it.
+
+### 5. Large Language Models and How They Are Built
+Explanation:
+This prompt covers the full life cycle of an LLM. The stages are listed in the order they happen (data collection, tokenization, architecture, pretraining, fine-tuning, deployment), so the answer follows a clear step-by-step pipeline. The request for a workflow diagram turns that pipeline into a flowchart, which is ideal for a report.
+
+# Claude vs ChatGPT Comparison
+
+<img width="638" height="602" alt="image" src="https://github.com/user-attachments/assets/1611cb00-5e80-4a8d-99b7-afc666be575c" />
+
+# Ratings
+<img width="618" height="435" alt="image" src="https://github.com/user-attachments/assets/e5f0e176-c626-4bc1-a212-404726b44234" />
+
+
+# Conclusion
+ChatGPT is better when you want a quick, eye-catching infographic image in one step.
+Claude is better when you want accurate, detailed explanations and clean, editable diagrams and charts.
+For your report, the best approach is to use both. Take the infographic-style images from ChatGPT and the detailed explanations and exact diagrams from Claude, then cross-check the two for accuracy.
+
+# Result 
+
+The five identical prompts were submitted to ChatGPT and Claude AI to generate responses on Generative AI and LLMs. Their outputs were compared based on accuracy, clarity, technical explanation and content quality.
